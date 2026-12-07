@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="36" viewBox="0 0 1280 36" role="img" aria-labelledby="t d" fill="none">
+<title id="t"></title><desc id="d">Decorative divider: a comet runs along a commit line</desc>
+<style>
+
+.sans{font-family:'GAM',Manrope,'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif}
+.mono{font-family:'GAP','IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.fb{transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion: reduce){*{animation-duration:0s!important;animation-delay:0s!important;animation-iteration-count:1!important}}
+
+@keyframes n0{0%,17.476%{fill:#0d1117;stroke:#484f58}19.976%{fill:#2f81f7;stroke:#2f81f7}39.143%,100%{fill:#0d1117;stroke:#484f58}}
+@keyframes n1{0%,32.905%{fill:#0d1117;stroke:#484f58}35.405%{fill:#2f81f7;stroke:#2f81f7}54.571%,100%{fill:#0d1117;stroke:#484f58}}
+@keyframes n2{0%,48.333%{fill:#0d1117;stroke:#484f58}50.833%{fill:#2f81f7;stroke:#2f81f7}70.0%,100%{fill:#0d1117;stroke:#484f58}}
+@keyframes n3{0%,63.762%{fill:#0d1117;stroke:#484f58}66.262%{fill:#2f81f7;stroke:#2f81f7}85.429%,100%{fill:#0d1117;stroke:#484f58}}
+@keyframes n4{0%,79.19%{fill:#0d1117;stroke:#484f58}81.69%{fill:#2f81f7;stroke:#2f81f7}100.0%,100%{fill:#0d1117;stroke:#484f58}}
+</style>
+<defs><linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#8b949e" stop-opacity="0"/><stop offset=".15" stop-color="#8b949e" stop-opacity=".8"/><stop offset=".85" stop-color="#8b949e" stop-opacity=".8"/><stop offset="1" stop-color="#8b949e" stop-opacity="0"/></linearGradient><radialGradient id="cm"><stop offset="0" stop-color="#cfe3ff"/><stop offset=".35" stop-color="#2f81f7" stop-opacity=".8"/><stop offset="1" stop-color="#2f81f7" stop-opacity="0"/></radialGradient><linearGradient id="tail" x1="0" x2="1"><stop offset="0" stop-color="#2f81f7" stop-opacity="0"/><stop offset="1" stop-color="#2f81f7" stop-opacity=".8"/></linearGradient></defs>
+<path d="M0 18H1280" stroke="url(#fade)" stroke-width="2.5" stroke-dasharray="1 7" stroke-linecap="round"/>
+<circle cx="160" cy="18" r="5" stroke-width="2.5" fill="#0d1117" stroke="#484f58" style="animation:n0 6.0s infinite"/>
+<circle cx="400" cy="18" r="5" stroke-width="2.5" fill="#0d1117" stroke="#484f58" style="animation:n1 6.0s infinite"/>
+<circle cx="640" cy="18" r="7" stroke-width="2.5" fill="#0d1117" stroke="#484f58" style="animation:n2 6.0s infinite"/>
+<circle cx="880" cy="18" r="5" stroke-width="2.5" fill="#0d1117" stroke="#484f58" style="animation:n3 6.0s infinite"/>
+<circle cx="1120" cy="18" r="5" stroke-width="2.5" fill="#0d1117" stroke="#484f58" style="animation:n4 6.0s infinite"/>
+<g><rect x="-150" y="16.5" width="150" height="3" rx="1.5" fill="url(#tail)"/><circle r="9" cy="18" fill="url(#cm)"/><animateTransform attributeName="transform" type="translate" values="-60 0;1440 0" keyTimes="0;1" dur="6.0s" begin=".3s" repeatCount="indefinite"/></g>
+</svg>
